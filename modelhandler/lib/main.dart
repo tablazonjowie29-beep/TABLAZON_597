@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:modelhander/screen/chat_screen.dart';
 import 'package:modelhander/screen/login_screen.dart';
 import 'package:modelhander/screen/student_screen%20(2).dart';
 import 'package:modelhander/screen/users_screen.dart';
@@ -21,8 +22,10 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: StudentPage(),
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+      ),
+      home: ChatPage(username: 'Blacky'),
       debugShowCheckedModeBanner: false,
     );
   }
